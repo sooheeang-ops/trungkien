@@ -18,12 +18,12 @@ window.NOI_DUNG = {
   chuLon: "Merry Christmas",
 
   // Người nhận
-  guiToi: "Lan Anh",
+  guiToi: "Bảo Ngọc",
 
   // Lời chúc: mỗi dòng là một câu. Muốn thêm dòng thì chép thêm một dòng giống vậy.
   loiChuc: [
-    "Giáng sinh vui vẻ nhé Lan Anh! Chúc bà luôn xinh đẹp, rạng rỡ, tiền đầy túi ,",
-    "Merry Christmas Lan Anh! Chúc cậu một mùa Noel thật ấm áp, ăn ngon mặc đẹp và nhận được nhiều quà.",
+    "Giáng sinh vui vẻ nhé Bảo Ngọc! Chúc bà luôn xinh đẹp, rạng rỡ, tiền đầy túi ,",
+    "Merry Christmas Bảo Ngọc! Chúc cậu một mùa Noel thật ấm áp, ăn ngon mặc đẹp và nhận được nhiều quà.",
     "Chúc Lan Anh một đêm Giáng sinh ngập tràn tiếng cười, mọi muộn phiền năm cũ đều tan biến hết nhé!.",
   ],
 
