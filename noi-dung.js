@@ -24,7 +24,7 @@ window.NOI_DUNG = {
   loiChuc: [
     "Giáng sinh vui vẻ nhé Bảo Ngọc! Chúc bà luôn xinh đẹp, rạng rỡ, tiền đầy túi ,",
     "Merry Christmas Bảo Ngọc! Chúc cậu một mùa Noel thật ấm áp, ăn ngon mặc đẹp và nhận được nhiều quà.",
-    "Chúc Lan Anh một đêm Giáng sinh ngập tràn tiếng cười, mọi muộn phiền năm cũ đều tan biến hết nhé!.",
+    "Chúc Bảo Ngọc một đêm Giáng sinh ngập tràn tiếng cười, mọi muộn phiền năm cũ đều tan biến hết nhé!.",
   ],
 
   // Câu chúc hiện ra mỗi lần bấm vào hộp quà dưới gốc cây
