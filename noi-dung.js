@@ -22,9 +22,9 @@ window.NOI_DUNG = {
 
   // Lời chúc: mỗi dòng là một câu. Muốn thêm dòng thì chép thêm một dòng giống vậy.
   loiChuc: [
-    "Giáng sinh vui vẻ nhé Lan! Chúc bà luôn xinh đẹp, rạng rỡ, tiền đầy túi và sớm có gấu nha,",
-    "Merry Christmas Lan! Chúc cậu một mùa Noel thật ấm áp, ăn ngon mặc đẹp và nhận được nhiều quà.",
-    "Chúc Lan một đêm Giáng sinh ngập tràn tiếng cười, mọi muộn phiền năm cũ đều tan biến hết nhé!.",
+    "Giáng sinh vui vẻ nhé Lan Anh! Chúc bà luôn xinh đẹp, rạng rỡ, tiền đầy túi ,",
+    "Merry Christmas Lan Anh! Chúc cậu một mùa Noel thật ấm áp, ăn ngon mặc đẹp và nhận được nhiều quà.",
+    "Chúc Lan Anh một đêm Giáng sinh ngập tràn tiếng cười, mọi muộn phiền năm cũ đều tan biến hết nhé!.",
   ],
 
   // Câu chúc hiện ra mỗi lần bấm vào hộp quà dưới gốc cây
